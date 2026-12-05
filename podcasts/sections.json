@@ -1070,7 +1070,7 @@
     {
         "id": "400081ca-be24-4731-bf1d-800958a8f9c2",
         "name": "1 - Contexto",
-        "color": "#717171",
+        "color": "#ff8f8f",
         "podcastId": "5bc21ad3-04e4-415e-b0c7-a491cdfcccab",
         "order": 1,
         "last": 1
@@ -1078,7 +1078,7 @@
     {
         "id": "b27e7178-fb55-43d2-99cc-f270f355fa1e",
         "name": "2 - Interpretações",
-        "color": "#717171",
+        "color": "#8dfaf5",
         "podcastId": "5bc21ad3-04e4-415e-b0c7-a491cdfcccab",
         "order": 2,
         "last": 4
@@ -1086,7 +1086,7 @@
     {
         "id": "1d7f80b5-d01c-4ad5-917c-567172b44b9e",
         "name": "3 - Encerramento",
-        "color": "#717171",
+        "color": "#474747",
         "podcastId": "5bc21ad3-04e4-415e-b0c7-a491cdfcccab",
         "order": 3,
         "last": 5
@@ -1102,7 +1102,7 @@
     {
         "id": "f6e0db02-8a67-4332-946f-8780ba565ac3",
         "name": "2 - Aplicação Prática",
-        "color": "#717171",
+        "color": "#ff6868",
         "podcastId": "98ecf4a0-9974-4a88-9398-3a8ebd5b4607",
         "order": 2,
         "last": 5
@@ -1110,7 +1110,7 @@
     {
         "id": "56e8290d-bf10-442f-9570-19f44d9e8446",
         "name": "3 - Síntese",
-        "color": "#717171",
+        "color": "#215220",
         "podcastId": "98ecf4a0-9974-4a88-9398-3a8ebd5b4607",
         "order": 3,
         "last": null
@@ -1126,7 +1126,7 @@
     {
         "id": "fe02986f-e34a-4e01-b0f0-aa5adf16f4ab",
         "name": "2 - Os 9 Equívocos",
-        "color": "#717171",
+        "color": "#ffdd79",
         "podcastId": "cebee102-4d4f-40d2-8e19-7c137dd0fd1c",
         "order": 2,
         "last": 11
@@ -1134,7 +1134,7 @@
     {
         "id": "7d4384bf-eb64-4314-b28f-8b6c6583416d",
         "name": "3 - Desfecho",
-        "color": "#717171",
+        "color": "#8985ff",
         "podcastId": "cebee102-4d4f-40d2-8e19-7c137dd0fd1c",
         "order": 3,
         "last": 13
@@ -1142,7 +1142,7 @@
     {
         "id": "a7b99d10-c4af-467c-9a0d-42f874f36ae2",
         "name": "1 - A Dinâmica do Reino e a Semeadura",
-        "color": "#717171",
+        "color": "#c6ffac",
         "podcastId": "777ffa4e-5f66-4754-a416-c2edc741136a",
         "order": 1,
         "last": 7
@@ -1150,7 +1150,7 @@
     {
         "id": "eb44ee30-a732-4a3b-aeb1-c5dbbed31863",
         "name": "2 - O Inestimável Valor do Reino e a Verdade",
-        "color": "#717171",
+        "color": "#f3a1ff",
         "podcastId": "777ffa4e-5f66-4754-a416-c2edc741136a",
         "order": 2,
         "last": 11
@@ -1158,7 +1158,7 @@
     {
         "id": "4bdea633-7715-47b2-9854-9c82bf720e0b",
         "name": "3 - Fé, Oração e Dependência",
-        "color": "#717171",
+        "color": "#3f8357",
         "podcastId": "777ffa4e-5f66-4754-a416-c2edc741136a",
         "order": 3,
         "last": 14
@@ -1166,7 +1166,7 @@
     {
         "id": "40756a3f-bc78-4dd6-8757-65e338c520c6",
         "name": "4 - Graça, Resgate e o Convite Divino",
-        "color": "#717171",
+        "color": "#35aaff",
         "podcastId": "777ffa4e-5f66-4754-a416-c2edc741136a",
         "order": 4,
         "last": 19
@@ -1174,7 +1174,7 @@
     {
         "id": "b3e028e1-1339-44c7-b50e-0323456f1450",
         "name": "5 - Vigilância, Responsabilidade e Julgamento",
-        "color": "#717171",
+        "color": "#6bfff1",
         "podcastId": "777ffa4e-5f66-4754-a416-c2edc741136a",
         "order": 5,
         "last": 29
@@ -1182,7 +1182,7 @@
     {
         "id": "bcf5efc6-5c07-484b-a3be-863602b5ebb0",
         "name": "1 - Introdução e Conceituação",
-        "color": "#717171",
+        "color": "#d258eb",
         "podcastId": "160e484c-09f3-43ab-865b-09ae1a98c104",
         "order": 1,
         "last": 1
@@ -1190,7 +1190,7 @@
     {
         "id": "08acf893-250f-4969-bb44-9fae68b9cdef",
         "name": "2 - O Antigo Testamento",
-        "color": "#717171",
+        "color": "#7b2c2c",
         "podcastId": "160e484c-09f3-43ab-865b-09ae1a98c104",
         "order": 2,
         "last": 3
@@ -1198,7 +1198,7 @@
     {
         "id": "8848137d-834f-4b91-9646-efc0298b0e6c",
         "name": "3 - O Novo Testamento",
-        "color": "#717171",
+        "color": "#66f8ff",
         "podcastId": "160e484c-09f3-43ab-865b-09ae1a98c104",
         "order": 3,
         "last": 6
@@ -1534,7 +1534,7 @@
     {
         "id": "c088b88e-6774-43e9-af59-2fcef8d308d5",
         "name": "2 - O Exemplo de Cristo e a Jornada Pessoal",
-        "color": "#717171",
+        "color": "#732b88",
         "podcastId": "9ca27739-fc69-4f75-8e11-8ad487072499",
         "order": 2,
         "last": 4
@@ -1542,7 +1542,7 @@
     {
         "id": "0d23df15-bcc5-43f6-a50e-22cab4ec99e2",
         "name": "3 - O Papel da Família e da Comunidade de Fé",
-        "color": "#717171",
+        "color": "#ff5858",
         "podcastId": "9ca27739-fc69-4f75-8e11-8ad487072499",
         "order": 3,
         "last": 6
