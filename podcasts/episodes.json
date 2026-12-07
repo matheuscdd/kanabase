@@ -5665,7 +5665,7 @@
     "podcastName": "Mergulho Profundo - Bíblia",
     "audio": "pt/mergulho-profundo-b%C3%ADblia/%C3%8Axodo/%C3%8Axodo%204/%C3%8Axodo%204.webm",
     "transcription": "pt/mergulho-profundo-b%C3%ADblia/%C3%8Axodo/%C3%8Axodo%204/%C3%8Axodo%204.transcription.json",
-    "color": "#5a37ff"
+    "color": "#f1efff"
   },
   {
     "id": "21c22519-f8a6-414b-b438-a244ac7d32df",
@@ -7771,7 +7771,7 @@
     "podcastName": "Mergulho Profundo - Bíblia",
     "audio": "pt/mergulho-profundo-b%C3%ADblia/Ju%C3%ADzes/Ju%C3%ADzes%205/Ju%C3%ADzes%205.webm",
     "transcription": "pt/mergulho-profundo-b%C3%ADblia/Ju%C3%ADzes/Ju%C3%ADzes%205/Ju%C3%ADzes%205.transcription.json",
-    "color": "#676767"
+    "color": "#e7e7e7"
   },
   {
     "id": "350472f1-540b-45e9-a6cf-c5b7a2cf38c1",
@@ -7914,7 +7914,7 @@
     "podcastName": "Mergulho Profundo - Bíblia",
     "audio": "pt/mergulho-profundo-b%C3%ADblia/Ju%C3%ADzes/Ju%C3%ADzes%2016/Ju%C3%ADzes%2016.webm",
     "transcription": "pt/mergulho-profundo-b%C3%ADblia/Ju%C3%ADzes/Ju%C3%ADzes%2016/Ju%C3%ADzes%2016.transcription.json",
-    "color": "#f044ff"
+    "color": "#292929"
   },
   {
     "id": "f92f8e85-554b-4aff-988b-c678fd93d020",
@@ -18483,7 +18483,7 @@
     "podcastName": "Mergulho Profundo - Bíblia",
     "audio": "pt/mergulho-profundo-b%C3%ADblia/Lucas/Lucas%2017/Lucas%2017.webm",
     "transcription": "pt/mergulho-profundo-b%C3%ADblia/Lucas/Lucas%2017/Lucas%2017.transcription.json",
-    "color": "#90a2be"
+    "color": "#2a5aa9"
   },
   {
     "id": "bda5bf83-c392-4e89-885b-c9b0863b235e",
@@ -23475,7 +23475,7 @@
     "podcastName": "Deep Dive - Bible",
     "audio": "en/deep-dive-bible/Exodus/Exodus%204/Exodus%204.webm",
     "transcription": "en/deep-dive-bible/Exodus/Exodus%204/Exodus%204.transcription.json",
-    "color": "#5a37ff"
+    "color": "#f1efff"
   },
   {
     "id": "7bc15074-6113-4d05-a0fb-812a4090ba06",
@@ -25581,7 +25581,7 @@
     "podcastName": "Deep Dive - Bible",
     "audio": "en/deep-dive-bible/Judges/Judges%205/Judges%205.webm",
     "transcription": "en/deep-dive-bible/Judges/Judges%205/Judges%205.transcription.json",
-    "color": "#676767"
+    "color": "#e7e7e7"
   },
   {
     "id": "28dae715-48c3-401f-9d3d-d655b8f91243",
@@ -25724,7 +25724,7 @@
     "podcastName": "Deep Dive - Bible",
     "audio": "en/deep-dive-bible/Judges/Judges%2016/Judges%2016.webm",
     "transcription": "en/deep-dive-bible/Judges/Judges%2016/Judges%2016.transcription.json",
-    "color": "#f044ff"
+    "color": "#292929"
   },
   {
     "id": "fc967815-19b7-4960-b998-cec4fb0e8cdb",
@@ -36293,7 +36293,7 @@
     "podcastName": "Deep Dive - Bible",
     "audio": "en/deep-dive-bible/Luke/Luke%2017/Luke%2017.webm",
     "transcription": "en/deep-dive-bible/Luke/Luke%2017/Luke%2017.transcription.json",
-    "color": "#90a2be"
+    "color": "#2a5aa9"
   },
   {
     "id": "f0add42e-7a2e-47a6-b501-d0f9889f4a75",
